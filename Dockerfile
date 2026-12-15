@@ -19,7 +19,7 @@ RUN curl -fsSL -o kubectl https://dl.k8s.io/release/$KUBECTL_VERSION/bin/$TARGET
 
 
 # The FIPS base keeps the runtime OS FIPS-configured, as the build verifies.
-FROM ghcr.io/gardenlinux/gardenlinux/fips:1877.28@sha256:60ce1d9bb98a00591e3cbaf962d370cb73c8e1edb0a39acde5c77ebbb23538d4 AS base
+FROM ghcr.io/gardenlinux/gardenlinux/fips:1877.31@sha256:c05f978a0df73aa78095f2bdcd3c75a19156e58839af6d226edd7a739997e802 AS base
 ARG TARGETOS
 ARG TARGETARCH
 ARG COMPONENT
